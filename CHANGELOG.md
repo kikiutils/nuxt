@@ -1,5 +1,35 @@
 # Changelog
 
+## v18.0.1
+
+[compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.0...v18.0.1)
+
+### 🩹 Fixes
+
+- Type parsed JSON and exports callback without any in scripts ([eb7fc35](https://github.com/kikiutils/nuxt/commit/eb7fc35))
+- Add `type-fest` dev dep to resolve lint errors ([571757f](https://github.com/kikiutils/nuxt/commit/571757f))
+
+### 📖 Documentation
+
+- Restructure README template ([225cd69](https://github.com/kikiutils/nuxt/commit/225cd69))
+- Drop codecov token from README badge template ([09df1e6](https://github.com/kikiutils/nuxt/commit/09df1e6))
+- Update README ([68b4ecd](https://github.com/kikiutils/nuxt/commit/68b4ecd))
+- Update README ([0372a18](https://github.com/kikiutils/nuxt/commit/0372a18))
+
+### 🏡 Chore
+
+- Forbid devDependency imports in published files ([8a236af](https://github.com/kikiutils/nuxt/commit/8a236af))
+- Upgrade deps ([fd1a1c4](https://github.com/kikiutils/nuxt/commit/fd1a1c4))
+
+### ✅ Tests
+
+- Restore spies and unstub envs and globals between tests ([f9b38cc](https://github.com/kikiutils/nuxt/commit/f9b38cc))
+- Type the server-rendered page fetch as a string ([221ffa6](https://github.com/kikiutils/nuxt/commit/221ffa6))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v18.0.0
 
 [compare changes](https://github.com/kikiutils/nuxt/compare/v17.0.0...v18.0.0)
