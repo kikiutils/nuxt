@@ -17,12 +17,20 @@
 pnpm add @kikiutils/nuxt
 ```
 
-<!-- Drop this section if the package has no optional peer dependencies. -->
 ## Optional Peer Dependencies
+
+Each package is only needed while its option is enabled. Options marked as on by default need the package installed, or set to `false`.
 
 | Package | Enables |
 | --- | --- |
-| `{{peer}}` | {{One line: what it adds}} |
+| `@kikiutils/shared` | `autoImportUtils['@kikiutils/shared']` (on by default); the date helpers also need `date-fns` |
+| `@element-plus/nuxt` | `enabledModules.elementPlus` |
+| `@nuxt/icon` | `enabledModules.icon` |
+| `@nuxtjs/color-mode` | `enabledModules.colorMode` |
+| `@nuxtjs/robots`, `nuxt-site-config` | `enabledModules.robots` (on by default; skipped when `@nuxtjs/seo` is installed) |
+| `@unocss/nuxt` | `enabledModules.unoCss` (on by default) |
+| `nuxt-security` | `enabledModules.security` |
+| `unplugin-fonts` | `enabledModules.unpluginFonts` (on by default) |
 
 ## License
 
