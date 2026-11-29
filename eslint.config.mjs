@@ -13,7 +13,12 @@ export default antfu(
     createBaseConfigs(),
     createStyleFilesConfigs(),
     createVueConfig(),
-    { rules: { 'ts/explicit-function-return-type': 'off' } },
+    {
+        rules: {
+            'node/no-unpublished-import': 'error',
+            'ts/explicit-function-return-type': 'off',
+        },
+    },
     {
         files: ['**/*.ts'],
         ignores: ['**/*.config.?([cm])ts'],
