@@ -30,7 +30,7 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
             overrides?.experimental,
             {
                 asyncContext: true,
-                // Modules that scan compiled output for resolveComponent() break when the template compiler imports components directly, e.g. @element-plus/nuxt loses component styles (element-plus/element-plus-nuxt#188). Runs before Nuxt's core components module reads it.
+                // Keep resolveComponent() in compiled output; @element-plus/nuxt scans it for styles (element-plus/element-plus-nuxt#188)
                 compilerComponentResolution: false,
                 extractSerializablePageMeta: true,
                 watcher: 'builder',
