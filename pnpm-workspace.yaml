@@ -28,6 +28,9 @@ updateNotifier: false
 packages:
   - playground
 
+skills:
+  dirs: []
+
 overrides:
   typescript: ^6.0.3
 

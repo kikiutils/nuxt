@@ -1,4 +1,10 @@
 {
+  "[nginx]": {
+    "editor.formatOnSave": true
+  },
+  "[shellscript]": {
+    "editor.formatOnSave": true
+  },
   "css.validate": false,
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
