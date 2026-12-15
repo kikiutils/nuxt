@@ -1,5 +1,34 @@
 # Changelog
 
+## v18.0.2
+
+[compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.1...v18.0.2)
+
+### 💅 Refactors
+
+- Tidy up `scripts/generate-package-exports.ts` ([81691a0](https://github.com/kikiutils/nuxt/commit/81691a0))
+- Simplify package export subpath handling ([3da4956](https://github.com/kikiutils/nuxt/commit/3da4956))
+
+### 🏡 Chore
+
+- Update vitest config ([b3dbdb3](https://github.com/kikiutils/nuxt/commit/b3dbdb3))
+- Remove eslint `--concurrency=auto` args ([ca971d9](https://github.com/kikiutils/nuxt/commit/ca971d9))
+- Update vscode settings ([aec3565](https://github.com/kikiutils/nuxt/commit/aec3565))
+- Update editorconfig ([0e1168c](https://github.com/kikiutils/nuxt/commit/0e1168c))
+- Update fam script ([205d65b](https://github.com/kikiutils/nuxt/commit/205d65b))
+- **scripts:** Unify the shell script header ([8d787db](https://github.com/kikiutils/nuxt/commit/8d787db))
+- **pnpm:** Disable workspace skills ([338b8c9](https://github.com/kikiutils/nuxt/commit/338b8c9))
+- Upgrade deps ([ebdbd9e](https://github.com/kikiutils/nuxt/commit/ebdbd9e))
+
+### 🎨 Styles
+
+- **nuxt-config-overrides:** Merge compilerComponentResolution comment into one line ([29324a3](https://github.com/kikiutils/nuxt/commit/29324a3))
+- **nuxt-config-overrides:** Shorten compilerComponentResolution comment ([0e9944b](https://github.com/kikiutils/nuxt/commit/0e9944b))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v18.0.1
 
 [compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.0...v18.0.1)
