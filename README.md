@@ -27,7 +27,7 @@ Each package is only needed while its option is enabled. Options marked as on by
 | `@element-plus/nuxt` | `enabledModules.elementPlus` |
 | `@nuxt/icon` | `enabledModules.icon` |
 | `@nuxtjs/color-mode` | `enabledModules.colorMode` |
-| `@nuxtjs/robots`, `nuxt-site-config` | `enabledModules.robots` (on by default; skipped when `@nuxtjs/seo` is installed) |
+| `@nuxtjs/robots`, `nuxt-site-config` | `enabledModules.robots` (on by default). Skipped when `@nuxtjs/seo` is registered with Nuxt. |
 | `@unocss/nuxt` | `enabledModules.unoCss` (on by default) |
 | `nuxt-security` | `enabledModules.security` |
 | `unplugin-fonts` | `enabledModules.unpluginFonts` (on by default) |

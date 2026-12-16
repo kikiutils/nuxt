@@ -8,6 +8,8 @@ export interface ModuleOptions {
             | false
             | {
                 /**
+                 * Call clipboard helpers only on the client.
+                 *
                  * @defaultValue true
                  */
                 clipboard?: boolean;
@@ -78,7 +80,7 @@ export interface ModuleOptions {
                 vue?: boolean;
 
                 /**
-                 * Browser-only functions; call on the client.
+                 * Call these helpers only on the client.
                  *
                  * @defaultValue true
                  */
@@ -87,7 +89,7 @@ export interface ModuleOptions {
       };
 
     /**
-     * Deep scan and auto-import `.ts` files from selected directories.
+     * Include nested `.ts` files under the selected source directories.
      */
     deepScanAutoImportDirs?:
       | false
@@ -131,7 +133,7 @@ export interface ModuleOptions {
           icon?: boolean;
 
           /**
-           * Skipped when `@nuxtjs/seo` is installed, which already includes it.
+           * Skip duplicate Robots setup when `@nuxtjs/seo` is registered with Nuxt.
            *
            * @defaultValue true
            */
@@ -166,7 +168,7 @@ export interface ModuleOptions {
       | false
       | {
           /**
-           * Autofill transition workaround.
+           * Delay browser autofill color changes to preserve the form's colors.
            *
            * @defaultValue true
            */
@@ -178,7 +180,7 @@ export interface ModuleOptions {
           reboot?: boolean;
 
           /**
-           * Global font rendering and tap highlight preferences.
+           * Smooth font rendering, disable font synthesis, and hide tap highlights globally.
            *
            * @defaultValue true
            */
@@ -186,8 +188,7 @@ export interface ModuleOptions {
       };
 
     /**
-     * Override this module's configuration presets.
-     * Priority: explicit overrides > module presets > native Nuxt configuration.
+     * Set values here to override module presets, which take precedence over native Nuxt settings.
      */
     nuxtConfigOverrides?: {
         devtools?: Partial<NuxtOptions['devtools']>;
@@ -198,7 +199,7 @@ export interface ModuleOptions {
     };
 
     /**
-     * Remove the `~` and `~/*` paths from the generated app tsconfig.
+     * Set to `false` to keep `~` and `~/*` aliases in the generated app tsconfig.
      *
      * @defaultValue true
      */

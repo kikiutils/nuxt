@@ -6,7 +6,6 @@ import type { ModuleOptions } from '../types/options';
 type AutoImportUtilsOptions = Exclude<ModuleOptions['autoImportUtils'], boolean | undefined>;
 type KikiutilsSharedAutoImportOptions = Exclude<AutoImportUtilsOptions['@kikiutils/shared'], boolean | undefined>;
 
-// Constants/Variables
 const kikiutilsSharedImportSources: Record<keyof KikiutilsSharedAutoImportOptions, string> = {
     clipboard: '@kikiutils/shared/clipboard',
     datetime: '@kikiutils/shared/datetime',
@@ -23,11 +22,9 @@ const kikiutilsSharedImportSources: Record<keyof KikiutilsSharedAutoImportOption
     web: '@kikiutils/shared/web',
 };
 
-// Functions
 export function setupAutoImportUtils(options: ModuleOptions) {
     if (!options.autoImportUtils) return;
 
-    // @kikiutils/shared
     const kikiutilsSharedOptions = options.autoImportUtils['@kikiutils/shared'];
     if (!kikiutilsSharedOptions) return;
     for (const key of objectKeys(kikiutilsSharedImportSources)) {

@@ -23,7 +23,7 @@ export default antfu(
         files: ['**/*.ts'],
         ignores: ['**/*.config.?([cm])ts'],
         rules: {
-            // Module dependencies cannot yet replace every installModule call, e.g. options or conditional installs.
+            // Install optional modules in setup so they see the Nuxt config overrides.
             'ts/no-deprecated': [
                 'error',
                 {

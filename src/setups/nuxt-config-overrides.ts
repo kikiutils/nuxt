@@ -11,7 +11,6 @@ type DevtoolsOptions = Exclude<NuxtOptions['devtools'], boolean>;
 export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
     const overrides = options.nuxtConfigOverrides;
 
-    // devtools
     if (overrides?.devtools !== undefined) {
         nuxt.options.devtools = typeof overrides.devtools === 'boolean'
             ? overrides.devtools
@@ -23,7 +22,6 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
             );
     }
 
-    // experimental
     Object.assign(
         nuxt.options.experimental,
         defu<NuxtOptions['experimental'], Array<Partial<NuxtOptions['experimental']>>>(
@@ -38,7 +36,6 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
         ),
     );
 
-    // nitroConfig
     const nitroConfig = defu(
         overrides?.nitro,
         {
@@ -56,7 +53,6 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
 
     Object.assign(nuxt.options.nitro, nitroConfig);
 
-    // typescript
     const compilerOverrides = overrides?.typescript?.tsConfig?.compilerOptions;
     const typescriptConfig = defu<NuxtOptions['typescript'], Array<Partial<NuxtOptions['typescript']>>>(
         overrides?.typescript,
@@ -83,7 +79,6 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
 
     Object.assign(nuxt.options.typescript, typescriptConfig);
 
-    // vite
     nuxt.options.vite = defu(
         overrides?.vite,
         { build: { assetsInlineLimit: 0 } },
