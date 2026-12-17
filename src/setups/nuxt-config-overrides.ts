@@ -33,26 +33,11 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
                 extractSerializablePageMeta: true,
                 watcher: 'builder',
             },
+            nuxt.options.experimental,
         ),
     );
 
-    const nitroConfig = defu(
-        overrides?.nitro,
-        {
-            compressPublicAssets: !nuxt.options.dev,
-            minify: !nuxt.options.dev,
-        },
-        nuxt.options.nitro,
-    );
-
-    // Preserve Nuxt's linked nitro.typescript.tsConfig / typescript.serverTsConfig accessors.
-    if (nuxt.options.nitro.typescript && nitroConfig.typescript) {
-        Object.assign(nuxt.options.nitro.typescript, nitroConfig.typescript);
-        nitroConfig.typescript = nuxt.options.nitro.typescript;
-    }
-
-    Object.assign(nuxt.options.nitro, nitroConfig);
-
+    // Merge before nitro: nitro.typescript.tsConfig shares storage with typescript.serverTsConfig, so nitro overrides must apply last.
     const compilerOverrides = overrides?.typescript?.tsConfig?.compilerOptions;
     const typescriptConfig = defu<NuxtOptions['typescript'], Array<Partial<NuxtOptions['typescript']>>>(
         overrides?.typescript,
@@ -78,6 +63,23 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
     );
 
     Object.assign(nuxt.options.typescript, typescriptConfig);
+
+    const nitroConfig = defu(
+        overrides?.nitro,
+        {
+            compressPublicAssets: !nuxt.options.dev,
+            minify: !nuxt.options.dev,
+        },
+        nuxt.options.nitro,
+    );
+
+    // Preserve Nuxt's linked nitro.typescript.tsConfig / typescript.serverTsConfig accessors.
+    if (nuxt.options.nitro.typescript && nitroConfig.typescript) {
+        Object.assign(nuxt.options.nitro.typescript, nitroConfig.typescript);
+        nitroConfig.typescript = nuxt.options.nitro.typescript;
+    }
+
+    Object.assign(nuxt.options.nitro, nitroConfig);
 
     nuxt.options.vite = defu(
         overrides?.vite,
