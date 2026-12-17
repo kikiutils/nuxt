@@ -48,6 +48,7 @@
     "xml",
     "yaml"
   ],
+  "eslint.workingDirectories": [{ "mode": "auto" }],
   "prettier.enable": false,
   "scss.validate": false,
   "stylelint.enable": true,
