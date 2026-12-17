@@ -15,5 +15,5 @@ export async function setup(nuxt: Nuxt) {
     };
 
     nuxtOptions.unocss = options;
-    await installModule('@unocss/nuxt', options, nuxt);
+    await installModule('@unocss/nuxt', {}, nuxt);
 }

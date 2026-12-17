@@ -15,5 +15,5 @@ export async function setup(nuxt: Nuxt) {
     };
 
     nuxtOptions.elementPlus = options;
-    await installModule('@element-plus/nuxt', options, nuxt);
+    await installModule('@element-plus/nuxt', {}, nuxt);
 }

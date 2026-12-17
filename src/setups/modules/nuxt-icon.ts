@@ -34,5 +34,5 @@ export async function setup(nuxt: Nuxt) {
     );
 
     nuxtOptions.icon = options;
-    await installModule('@nuxt/icon', options, nuxt);
+    await installModule('@nuxt/icon', {}, nuxt);
 }

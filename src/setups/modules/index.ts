@@ -3,6 +3,7 @@ import type { Nuxt } from '@nuxt/schema';
 
 import type { ModuleOptions } from '../../types/options';
 
+// Setups keep options in nuxt.options[configKey] and pass `{}` inline: installModule defu-merges inline options with that key, so passing the same object duplicates its arrays.
 export async function setupModules(options: ModuleOptions, nuxt: Nuxt) {
     if (!options.enabledModules) return;
     if (options.enabledModules.colorMode) await (await import('./nuxtjs-color-mode')).setup(nuxt);

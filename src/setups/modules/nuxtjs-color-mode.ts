@@ -20,5 +20,5 @@ export async function setup(nuxt: Nuxt) {
     );
 
     nuxtOptions.colorMode = options;
-    await installModule('@nuxtjs/color-mode', options, nuxt);
+    await installModule('@nuxtjs/color-mode', {}, nuxt);
 }
