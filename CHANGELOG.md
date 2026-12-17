@@ -1,5 +1,45 @@
 # Changelog
 
+## v18.0.3
+
+[compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.2...v18.0.3)
+
+### 🩹 Fixes
+
+- **generate-package-exports:** Verify exports when TMPDIR is a symlink ([b796967](https://github.com/kikiutils/nuxt/commit/b796967))
+- **upgrade-dependencies:** Match the -c flag with " $* " ([99deb48](https://github.com/kikiutils/nuxt/commit/99deb48))
+- **modules:** Pass empty inline options so installModule doesn't merge configured options with themselves ([470c194](https://github.com/kikiutils/nuxt/commit/470c194))
+- **config-overrides:** Keep Nuxt's experimental defaults and apply nitro typescript overrides last ([3316286](https://github.com/kikiutils/nuxt/commit/3316286))
+- **auto-imports:** Register the globals directory so the dev watcher refreshes nested globals ([a74d9c6](https://github.com/kikiutils/nuxt/commit/a74d9c6))
+
+### 📖 Documentation
+
+- Clarify option docs and drop redundant comments ([8a5cfb2](https://github.com/kikiutils/nuxt/commit/8a5cfb2))
+- **readme:** Describe what the module provides ([6f5e0da](https://github.com/kikiutils/nuxt/commit/6f5e0da))
+- **readme:** Add the minimal usage example and restore the template comment ([0e77bb9](https://github.com/kikiutils/nuxt/commit/0e77bb9))
+
+### 📦 Build
+
+- **tsdown:** Use a glob entry so every src file becomes a subpath export ([49bedc5](https://github.com/kikiutils/nuxt/commit/49bedc5))
+
+### 🏡 Chore
+
+- Upgrade deps ([aa3e3a3](https://github.com/kikiutils/nuxt/commit/aa3e3a3))
+- Upgrade deps ([755f6ab](https://github.com/kikiutils/nuxt/commit/755f6ab))
+- **package:** Prefill author ([3cf91e7](https://github.com/kikiutils/nuxt/commit/3cf91e7))
+- Upgrade deps ([660a3a9](https://github.com/kikiutils/nuxt/commit/660a3a9))
+- **package:** Fill in description and keywords, export ./package.json ([dd04c7d](https://github.com/kikiutils/nuxt/commit/dd04c7d))
+- **vscode:** Restore eslint.workingDirectories from the template ([e7f7fdb](https://github.com/kikiutils/nuxt/commit/e7f7fdb))
+- **pnpm:** Drop stale trustPolicyExclude and allowBuilds entries ([81a9cca](https://github.com/kikiutils/nuxt/commit/81a9cca))
+
+### ✅ Tests
+
+- Fix a test name typo ([b3f1386](https://github.com/kikiutils/nuxt/commit/b3f1386))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v18.0.2
 
 [compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.1...v18.0.2)
