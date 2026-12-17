@@ -7,7 +7,7 @@
 [![License][license-src]][license-href]
 [![Nuxt][nuxt-src]][nuxt-href]
 
-{{One sentence: what the package provides and its main differentiator, plus any package-wide limit (e.g. "ESM only", "Node.js only").}}
+Nuxt 4 module that applies opinionated Nuxt config presets and base styles, installs common modules (UnoCSS, Robots, Element Plus, and more) with preset options, and auto-imports `@kikiutils/shared` utilities. ESM only.
 
 - [✨ Release Notes](./CHANGELOG.md)
 
