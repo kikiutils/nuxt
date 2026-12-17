@@ -17,6 +17,7 @@ Nuxt 4 module that applies opinionated Nuxt config presets and base styles, inst
 pnpm add @kikiutils/nuxt
 ```
 
+<!-- Drop this section if the package has no optional peer dependencies. -->
 ## Optional Peer Dependencies
 
 Each package is only needed while its option is enabled. Options marked as on by default need the package installed, or set to `false`.
@@ -31,6 +32,16 @@ Each package is only needed while its option is enabled. Options marked as on by
 | `@unocss/nuxt` | `enabledModules.unoCss` (on by default) |
 | `nuxt-security` | `enabledModules.security` |
 | `unplugin-fonts` | `enabledModules.unpluginFonts` (on by default) |
+
+## Usage
+
+```ts
+// nuxt.config.ts
+export default defineNuxtConfig({
+    kikiutilsNuxt: {},
+    modules: ['@kikiutils/nuxt'],
+});
+```
 
 ## License
 
