@@ -12,7 +12,7 @@ import {
 describe('ssr', async () => {
     await setup({ rootDir: fileURLToPath(new URL('./fixtures/basic', import.meta.url)) });
 
-    it('should renders the index page', async ({ expect }) => {
+    it('should render the index page', async ({ expect }) => {
         const html = await $fetch<string>('/');
         expect(html).toContain('<div>basic</div>');
     });
