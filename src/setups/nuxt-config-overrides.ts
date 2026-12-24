@@ -28,8 +28,6 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
             overrides?.experimental,
             {
                 asyncContext: true,
-                // Keep resolveComponent() in compiled output; @element-plus/nuxt scans it for styles (element-plus/element-plus-nuxt#188)
-                compilerComponentResolution: false,
                 extractSerializablePageMeta: true,
                 watcher: 'builder',
             },
