@@ -49,6 +49,7 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
                 },
             },
             serverTsConfig: { compilerOptions: { noImplicitOverride: compilerOverrides?.noImplicitOverride ?? true } },
+            sharedTsConfig: { compilerOptions: { noUncheckedSideEffectImports: compilerOverrides?.noUncheckedSideEffectImports ?? true } },
             tsConfig: {
                 compilerOptions: {
                     noImplicitOverride: true,
