@@ -56,11 +56,11 @@
   },
   "peerDependencies": {
     "@element-plus/nuxt": "^1.2.1",
-    "@kikiutils/shared": "^25.0.0",
+    "@kikiutils/shared": "^25.2.0",
     "@nuxt/icon": "^2.6.5",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/robots": "^7.3.0",
-    "@unocss/nuxt": "^66.14.0",
+    "@nuxtjs/robots": "^7.3.1",
+    "@unocss/nuxt": "^66.15.0",
     "nuxt": "^4.7.1",
     "nuxt-security": "^2.7.0",
     "nuxt-site-config": "^5.2.0",
@@ -99,26 +99,26 @@
     "@nuxt/kit": "^4.7.1",
     "@vueuse/nuxt": ">=15.0.0",
     "defu": "^6.1.7",
-    "ts-extras": "^3.0.0"
+    "ts-extras": "^3.0.2"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@element-plus/nuxt": "^1.2.1",
-    "@kikiutils/eslint-config": "^12.4.0",
-    "@kikiutils/shared": "^25.1.1",
-    "@kikiutils/stylelint-config": "^0.7.0",
+    "@kikiutils/eslint-config": "^12.5.1",
+    "@kikiutils/shared": "^25.2.0",
+    "@kikiutils/stylelint-config": "^1.0.0",
     "@nuxt/icon": "^2.6.5",
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.7.1",
     "@nuxt/test-utils": "^4.5.0",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/robots": "^7.3.0",
+    "@nuxtjs/robots": "^7.3.1",
     "@types/node": "^26.6.12",
     "@unocss/nuxt": "^66.14.0",
     "@vitest/coverage-v8": "^5.1.2",
     "changelogen": "^0.6.2",
     "eslint": "^10.17.0",
-    "knip": "^6.56.0",
+    "knip": "^6.57.0",
     "nuxt": "^4.7.1",
     "nuxt-security": "^2.7.0",
     "nuxt-site-config": "^5.2.0",
@@ -128,6 +128,6 @@
     "typescript": "^6.0.3",
     "unplugin-fonts": "^2.1.0",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.2"
+    "vue-tsc": "^3.4.4"
   }
 }
