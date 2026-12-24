@@ -1,5 +1,36 @@
 # Changelog
 
+## v19.0.0
+
+[compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.3...v19.0.0)
+
+### 🚀 Enhancements
+
+- **config-overrides:** ⚠️  Enable stricter vue-tsc template checks by default ([7973730](https://github.com/kikiutils/nuxt/commit/7973730))
+- **config-overrides:** Check side-effect imports in shared code ([6fbbe14](https://github.com/kikiutils/nuxt/commit/6fbbe14))
+
+### 🩹 Fixes
+
+- **modules:** Disable the Element Plus dev cache by default ([f38ee2f](https://github.com/kikiutils/nuxt/commit/f38ee2f))
+
+### 💅 Refactors
+
+- **config-overrides:** Drop the compilerComponentResolution workaround ([a740043](https://github.com/kikiutils/nuxt/commit/a740043))
+
+### 🏡 Chore
+
+- Upgrade deps ([8f31b6c](https://github.com/kikiutils/nuxt/commit/8f31b6c))
+- **deps:** ⚠️  Require @kikiutils/shared v26 ([c0eca6d](https://github.com/kikiutils/nuxt/commit/c0eca6d))
+
+#### ⚠️ Breaking Changes
+
+- **config-overrides:** ⚠️  Enable stricter vue-tsc template checks by default ([7973730](https://github.com/kikiutils/nuxt/commit/7973730))
+- **deps:** ⚠️  Require @kikiutils/shared v26 ([c0eca6d](https://github.com/kikiutils/nuxt/commit/c0eca6d))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v18.0.3
 
 [compare changes](https://github.com/kikiutils/nuxt/compare/v18.0.2...v18.0.3)

@@ -1,7 +1,7 @@
 {
   "name": "@kikiutils/nuxt",
   "type": "module",
-  "version": "18.0.3",
+  "version": "19.0.0",
   "description": "Nuxt 4 module that applies opinionated Nuxt config presets and base styles, installs common modules (UnoCSS, Robots, Element Plus, and more) with preset options, and auto-imports @kikiutils/shared utilities. ESM only.",
   "author": "kiki-kanri",
   "license": "MIT",
