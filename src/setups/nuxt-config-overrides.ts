@@ -57,6 +57,11 @@ export function setupNuxtConfigOverrides(options: ModuleOptions, nuxt: Nuxt) {
                     noUnusedLocals: true,
                     noUnusedParameters: true,
                 },
+                vueCompilerOptions: {
+                    checkUnknownComponents: true,
+                    strictCssModules: true,
+                    strictVModel: true,
+                },
             },
         },
         nuxt.options.typescript,
