@@ -11,6 +11,8 @@ export async function setup(nuxt: Nuxt) {
 
     const options: Partial<ElementPlusOptions> = {
         ...nuxtOptions.elementPlus,
+        // The dev cache template is never written to disk, so auto-imported Element Plus types resolve to `any`.
+        cache: nuxtOptions.elementPlus?.cache ?? false,
         themes: nuxtOptions.elementPlus?.themes ?? ['dark'],
     };
 
