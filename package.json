@@ -56,7 +56,7 @@
   },
   "peerDependencies": {
     "@element-plus/nuxt": "^1.2.1",
-    "@kikiutils/shared": "^25.2.0",
+    "@kikiutils/shared": "^26.0.0",
     "@nuxt/icon": "^2.6.5",
     "@nuxtjs/color-mode": "^4.2.0",
     "@nuxtjs/robots": "^7.3.1",
@@ -105,7 +105,7 @@
     "@antfu/eslint-config": "^10.0.0",
     "@element-plus/nuxt": "^1.2.1",
     "@kikiutils/eslint-config": "^12.5.1",
-    "@kikiutils/shared": "^25.2.0",
+    "@kikiutils/shared": "^26.0.0",
     "@kikiutils/stylelint-config": "^1.0.0",
     "@nuxt/icon": "^2.6.5",
     "@nuxt/module-builder": "^1.0.4",

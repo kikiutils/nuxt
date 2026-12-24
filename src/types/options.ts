@@ -15,8 +15,6 @@ export interface ModuleOptions {
                 clipboard?: boolean;
 
                 /**
-                 * Requires `date-fns`.
-                 *
                  * @defaultValue true
                  */
                 datetime?: boolean;
@@ -29,8 +27,6 @@ export interface ModuleOptions {
                 elementPlus?: boolean;
 
                 /**
-                 * Requires `date-fns`.
-                 *
                  * @defaultValue true
                  */
                 enhancedDate?: boolean;
